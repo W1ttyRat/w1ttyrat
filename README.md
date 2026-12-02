@@ -26,12 +26,12 @@ I build web apps for courses and team projects, and games in Godot in my own tim
 <td width="50%"><a href="https://github.com/W1ttyRat/gladiatus"><img src="assets/cards/gladiatus.svg" alt="Arena RPG" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/W1ttyRat/Browser-Game"><img src="assets/cards/Browser-Game.svg" alt="Gladiator board game" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/W1ttyRat/LibraryManagement"><img src="assets/cards/LibraryManagement.svg" alt="Library Management" width="100%"></a></td>
 <td width="50%"><a href="https://github.com/W1ttyRat/Tarkvara-Projekt"><img src="assets/cards/Tarkvara-Projekt.svg" alt="Inspection booking system" width="100%"></a></td>
 </tr>
 </table>
 
-More, including coursework, is on [my site](https://w1ttyrat.github.io).
+<a href="https://w1ttyrat.github.io"><img src="assets/website.svg" alt="See all my projects and coursework at w1ttyrat.github.io" width="100%"></a>
 
 <picture>
   <img src="assets/stats.svg" alt="GitHub stats for W1ttyRat" width="100%">
