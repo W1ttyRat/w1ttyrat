@@ -1,11 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="Licence plate reader">
 <style>
-.bg{fill:#E6EDEE}.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#C45B78;font:600 12px sans-serif}
-@media (prefers-color-scheme: dark){.bg{fill:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#E58FA3}}
+.bg{fill:#E6EDEE}.bgf{fill:#E6EDEE}.bgs{stroke:#E6EDEE;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#D9A200;font:600 12px sans-serif}
+.a{fill:#D9A200}.as{stroke:#D9A200;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.thick{stroke-width:5}.soft{opacity:.4}
+.ff,.fl{fill:#1F3A4D}.fs{stroke:#1F3A4D;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.dash{stroke-width:1.5;stroke-dasharray:3 3;opacity:.6}
+.pl{fill:#1F3A4D;font:700 13px monospace}
+@media (prefers-color-scheme: dark){.bg,.bgf{fill:#1F3A4D}.bgs{stroke:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#FFD24A}.a{fill:#FFD24A}.as{stroke:#FFD24A}.ff,.fl,.pl{fill:#E6EDEE}.fs{stroke:#E6EDEE}}
 </style>
 <rect class="bg" width="400" height="140" rx="8"/>
-<text class="t" x="20" y="36">Licence plate reader</text>
-<text class="d" x="20" y="64">Finds cars in video, reads their plates</text>
-<text class="d" x="20" y="83">and checks them against a list.</text>
-<text class="k" x="20" y="118">Python  ·  OpenCV  ·  YOLO</text>
+<rect x="0" y="0" width="6" height="140" class="a"/>
+<text class="t" x="22" y="36">Licence plate reader</text>
+<text class="d" x="22" y="64">Finds cars in video, reads their plates</text>
+<text class="d" x="22" y="83">and checks them against a list.</text>
+<text class="k" x="22" y="118">Python  ·  OpenCV  ·  YOLO</text>
+<g transform="translate(300 25)"><rect class="fs" x="10" y="32" width="70" height="28" rx="4"/><text class="pl" x="45" y="52" text-anchor="middle">ABC 123</text><g class="as thick"><path d="M2 22 V12 H12 M78 12 H88 V22 M88 70 V80 H78 M12 80 H2 V70"/></g></g>
 </svg>

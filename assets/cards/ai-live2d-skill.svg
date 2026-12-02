@@ -1,11 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="ai-live2d-skill">
 <style>
-.bg{fill:#E6EDEE}.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#C45B78;font:600 12px sans-serif}
-@media (prefers-color-scheme: dark){.bg{fill:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#E58FA3}}
+.bg{fill:#E6EDEE}.bgf{fill:#E6EDEE}.bgs{stroke:#E6EDEE;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#8A5CC4;font:600 12px sans-serif}
+.a{fill:#8A5CC4}.as{stroke:#8A5CC4;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.thick{stroke-width:5}.soft{opacity:.4}
+.ff,.fl{fill:#1F3A4D}.fs{stroke:#1F3A4D;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.dash{stroke-width:1.5;stroke-dasharray:3 3;opacity:.6}
+.pl{fill:#1F3A4D;font:700 13px monospace}
+@media (prefers-color-scheme: dark){.bg,.bgf{fill:#1F3A4D}.bgs{stroke:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#B994F0}.a{fill:#B994F0}.as{stroke:#B994F0}.ff,.fl,.pl{fill:#E6EDEE}.fs{stroke:#E6EDEE}}
 </style>
 <rect class="bg" width="400" height="140" rx="8"/>
-<text class="t" x="20" y="36">ai-live2d-skill</text>
-<text class="d" x="20" y="64">Claude skill: AI-generated character to a</text>
-<text class="d" x="20" y="83">rigged Live2D model for desktop pets.</text>
-<text class="k" x="20" y="118">Python  ·  Krita  ·  Cubism</text>
+<rect x="0" y="0" width="6" height="140" class="a"/>
+<text class="t" x="22" y="36">ai-live2d-skill</text>
+<text class="d" x="22" y="64">Claude skill: AI-generated character to a</text>
+<text class="d" x="22" y="83">rigged Live2D model for desktop pets.</text>
+<text class="k" x="22" y="118">Python  ·  Krita  ·  Cubism</text>
+<g transform="translate(300 25)"><path class="a" d="M20 34 L18 8 L38 24 Z M70 34 L72 8 L52 24 Z"/><ellipse class="fs" cx="45" cy="52" rx="30" ry="28"/><g class="fs dash"><path d="M15 52 H75 M45 24 V80 M22 36 Q45 48 68 36 M22 68 Q45 56 68 68"/></g><g class="a"><circle cx="34" cy="50" r="3.5"/><circle cx="56" cy="50" r="3.5"/></g><path class="as" d="M40 64 Q45 69 50 64"/></g>
 </svg>

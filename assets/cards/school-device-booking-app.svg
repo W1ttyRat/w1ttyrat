@@ -1,11 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="School device booking">
 <style>
-.bg{fill:#E6EDEE}.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#C45B78;font:600 12px sans-serif}
-@media (prefers-color-scheme: dark){.bg{fill:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#E58FA3}}
+.bg{fill:#E6EDEE}.bgf{fill:#E6EDEE}.bgs{stroke:#E6EDEE;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#D4731A;font:600 12px sans-serif}
+.a{fill:#D4731A}.as{stroke:#D4731A;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.thick{stroke-width:5}.soft{opacity:.4}
+.ff,.fl{fill:#1F3A4D}.fs{stroke:#1F3A4D;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.dash{stroke-width:1.5;stroke-dasharray:3 3;opacity:.6}
+.pl{fill:#1F3A4D;font:700 13px monospace}
+@media (prefers-color-scheme: dark){.bg,.bgf{fill:#1F3A4D}.bgs{stroke:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#F2A24B}.a{fill:#F2A24B}.as{stroke:#F2A24B}.ff,.fl,.pl{fill:#E6EDEE}.fs{stroke:#E6EDEE}}
 </style>
 <rect class="bg" width="400" height="140" rx="8"/>
-<text class="t" x="20" y="36">School device booking</text>
-<text class="d" x="20" y="64">Booking app for teachers to reserve</text>
-<text class="d" x="20" y="83">school devices, with an admin role.</text>
-<text class="k" x="20" y="118">TypeScript  ·  PostgreSQL</text>
+<rect x="0" y="0" width="6" height="140" class="a"/>
+<text class="t" x="22" y="36">School device booking</text>
+<text class="d" x="22" y="64">Booking app for teachers to reserve</text>
+<text class="d" x="22" y="83">school devices, with an admin role.</text>
+<text class="k" x="22" y="118">TypeScript  ·  PostgreSQL</text>
+<g transform="translate(300 25)"><rect class="fs" x="6" y="10" width="78" height="70" rx="7"/><path class="a" d="M6 17 a7 7 0 0 1 7-7 H77 a7 7 0 0 1 7 7 V28 H6 Z"/><g class="fl"><rect x="14" y="36" width="10" height="8" rx="2"/><rect x="30" y="36" width="10" height="8" rx="2"/><rect x="46" y="36" width="10" height="8" rx="2"/><rect x="62" y="36" width="10" height="8" rx="2"/><rect x="14" y="52" width="10" height="8" rx="2"/><rect x="62" y="52" width="10" height="8" rx="2"/><rect x="30" y="66" width="10" height="8" rx="2"/></g><rect class="a" x="46" y="52" width="10" height="8" rx="2"/><path class="bgs" d="M48 56 l2 2 l4-4"/></g>
 </svg>

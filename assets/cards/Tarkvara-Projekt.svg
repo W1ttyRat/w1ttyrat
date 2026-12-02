@@ -1,11 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="Inspection booking system">
 <style>
-.bg{fill:#E6EDEE}.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#C45B78;font:600 12px sans-serif}
-@media (prefers-color-scheme: dark){.bg{fill:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#E58FA3}}
+.bg{fill:#E6EDEE}.bgf{fill:#E6EDEE}.bgs{stroke:#E6EDEE;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#1F8F8A;font:600 12px sans-serif}
+.a{fill:#1F8F8A}.as{stroke:#1F8F8A;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.thick{stroke-width:5}.soft{opacity:.4}
+.ff,.fl{fill:#1F3A4D}.fs{stroke:#1F3A4D;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.dash{stroke-width:1.5;stroke-dasharray:3 3;opacity:.6}
+.pl{fill:#1F3A4D;font:700 13px monospace}
+@media (prefers-color-scheme: dark){.bg,.bgf{fill:#1F3A4D}.bgs{stroke:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#5CD1CB}.a{fill:#5CD1CB}.as{stroke:#5CD1CB}.ff,.fl,.pl{fill:#E6EDEE}.fs{stroke:#E6EDEE}}
 </style>
 <rect class="bg" width="400" height="140" rx="8"/>
-<text class="t" x="20" y="36">Inspection booking system</text>
-<text class="d" x="20" y="64">Booking app for vehicle inspections,</text>
-<text class="d" x="20" y="83">built in a team of three.</text>
-<text class="k" x="20" y="118">JavaScript  ·  Node.js  ·  PostgreSQL</text>
+<rect x="0" y="0" width="6" height="140" class="a"/>
+<text class="t" x="22" y="36">Inspection booking system</text>
+<text class="d" x="22" y="64">Booking app for vehicle inspections,</text>
+<text class="d" x="22" y="83">built in a team of three.</text>
+<text class="k" x="22" y="118">JavaScript  ·  Node.js  ·  PostgreSQL</text>
+<g transform="translate(300 25)"><path class="fs" d="M4 62 V50 Q4 44 10 43 L22 40 L32 28 H60 L70 40 L82 43 Q88 44 88 50 V62 Z"/><path class="fs" d="M30 40 L36 31 H56 L62 40 Z"/><circle class="ff" cx="24" cy="64" r="9"/><circle class="ff" cx="68" cy="64" r="9"/><circle class="bgf" cx="24" cy="64" r="3.5"/><circle class="bgf" cx="68" cy="64" r="3.5"/><circle class="a" cx="70" cy="22" r="14"/><path class="bgs" d="M63 22 l5 5 l9-10"/></g>
 </svg>

@@ -1,11 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="Arena RPG">
 <style>
-.bg{fill:#E6EDEE}.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#C45B78;font:600 12px sans-serif}
-@media (prefers-color-scheme: dark){.bg{fill:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#E58FA3}}
+.bg{fill:#E6EDEE}.bgf{fill:#E6EDEE}.bgs{stroke:#E6EDEE;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#A8751F;font:600 12px sans-serif}
+.a{fill:#A8751F}.as{stroke:#A8751F;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.thick{stroke-width:5}.soft{opacity:.4}
+.ff,.fl{fill:#1F3A4D}.fs{stroke:#1F3A4D;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.dash{stroke-width:1.5;stroke-dasharray:3 3;opacity:.6}
+.pl{fill:#1F3A4D;font:700 13px monospace}
+@media (prefers-color-scheme: dark){.bg,.bgf{fill:#1F3A4D}.bgs{stroke:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#F2B84B}.a{fill:#F2B84B}.as{stroke:#F2B84B}.ff,.fl,.pl{fill:#E6EDEE}.fs{stroke:#E6EDEE}}
 </style>
 <rect class="bg" width="400" height="140" rx="8"/>
-<text class="t" x="20" y="36">Arena RPG</text>
-<text class="d" x="20" y="64">Text-based browser RPG. Fights run on the</text>
-<text class="d" x="20" y="83">server and replay round by round.</text>
-<text class="k" x="20" y="118">React  ·  Express  ·  PostgreSQL</text>
+<rect x="0" y="0" width="6" height="140" class="a"/>
+<text class="t" x="22" y="36">Arena RPG</text>
+<text class="d" x="22" y="64">Text-based browser RPG. Fights run on the</text>
+<text class="d" x="22" y="83">server and replay round by round.</text>
+<text class="k" x="22" y="118">React  ·  Express  ·  PostgreSQL</text>
+<g transform="translate(300 25)"><path class="fs" d="M45 6 L80 18 V44 C80 64 63 77 45 84 C27 77 10 64 10 44 V18 Z"/><g class="as thick"><line x1="27" y1="28" x2="63" y2="64"/><line x1="63" y1="28" x2="27" y2="64"/></g><g class="ff"><rect x="21" y="22" width="12" height="5" rx="2" transform="rotate(45 27 25)"/><rect x="57" y="22" width="12" height="5" rx="2" transform="rotate(-45 63 25)"/></g></g>
 </svg>
