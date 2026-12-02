@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="ai-live2d-skill">
-<style>
-.bg{fill:#E6EDEE}.bgf{fill:#E6EDEE}.bgs{stroke:#E6EDEE;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
-.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#8A5CC4;font:600 12px sans-serif}
-.a{fill:#8A5CC4}.as{stroke:#8A5CC4;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.thick{stroke-width:5}.soft{opacity:.4}
-.ff,.fl{fill:#1F3A4D}.fs{stroke:#1F3A4D;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.dash{stroke-width:1.5;stroke-dasharray:3 3;opacity:.6}
-.pl{fill:#1F3A4D;font:700 13px monospace}
-@media (prefers-color-scheme: dark){.bg,.bgf{fill:#1F3A4D}.bgs{stroke:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#B994F0}.a{fill:#B994F0}.as{stroke:#B994F0}.ff,.fl,.pl{fill:#E6EDEE}.fs{stroke:#E6EDEE}}
-</style>
-<rect class="bg" width="400" height="140" rx="8"/>
-<rect x="0" y="0" width="6" height="140" class="a"/>
-<text class="t" x="22" y="36">ai-live2d-skill</text>
-<text class="d" x="22" y="64">Claude skill: AI-generated character to a</text>
-<text class="d" x="22" y="83">rigged Live2D model for desktop pets.</text>
-<text class="k" x="22" y="118">Python  ·  Krita  ·  Cubism</text>
-<g transform="translate(300 25)"><path class="a" d="M20 34 L18 8 L38 24 Z M70 34 L72 8 L52 24 Z"/><ellipse class="fs" cx="45" cy="52" rx="30" ry="28"/><g class="fs dash"><path d="M15 52 H75 M45 24 V80 M22 36 Q45 48 68 36 M22 68 Q45 56 68 68"/></g><g class="a"><circle cx="34" cy="50" r="3.5"/><circle cx="56" cy="50" r="3.5"/></g><path class="as" d="M40 64 Q45 69 50 64"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150" role="img" aria-label="ai-live2d-skill"><g font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace"><g transform="rotate(0.8 200 75)"><rect x="18" y="18" width="366" height="118" rx="10" fill="#1B1B1F"/><rect x="12" y="12" width="366" height="118" rx="10" fill="#8FC1FF" stroke="#1B1B1F" stroke-width="3"/><text x="30" y="46" font-size="17" font-weight="700" fill="#1B1B1F">ai-live2d-skill</text><text x="30" y="70" font-size="12.5" fill="#1B1B1F">Claude skill: AI-generated character to a</text><text x="30" y="88" font-size="12.5" fill="#1B1B1F">rigged Live2D model for desktop pets.</text><rect x="30" y="98" width="62" height="24" rx="12" fill="#1B1B1F"/><rect x="30" y="98" width="62" height="24" rx="12" fill="#1B1B1F" stroke="#1B1B1F" stroke-width="2.5"/><text x="61.0" y="114.5" font-size="11" font-weight="700" fill="#FFE14D" text-anchor="middle">Python</text><rect x="100" y="98" width="55" height="24" rx="12" fill="#1B1B1F"/><rect x="100" y="98" width="55" height="24" rx="12" fill="#1B1B1F" stroke="#1B1B1F" stroke-width="2.5"/><text x="127.5" y="114.5" font-size="11" font-weight="700" fill="#FFE14D" text-anchor="middle">Krita</text><rect x="163" y="98" width="62" height="24" rx="12" fill="#1B1B1F"/><rect x="163" y="98" width="62" height="24" rx="12" fill="#1B1B1F" stroke="#1B1B1F" stroke-width="2.5"/><text x="194.0" y="114.5" font-size="11" font-weight="700" fill="#FFE14D" text-anchor="middle">Cubism</text><rect x="165" y="2" width="70" height="20" fill="#FFE14D" fill-opacity=".85" stroke="#1B1B1F" stroke-width="1.5" transform="rotate(-3 200 12)"/></g></g></svg>
