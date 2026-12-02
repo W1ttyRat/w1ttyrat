@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="Webstore">
+<style>
+.bg{fill:#E6EDEE}.t{fill:#1F3A4D;font:600 18px sans-serif}.d{fill:#1F3A4D;font:13px sans-serif}.k{fill:#C45B78;font:600 12px sans-serif}
+@media (prefers-color-scheme: dark){.bg{fill:#1F3A4D}.t{fill:#F2B84B}.d{fill:#E6EDEE}.k{fill:#E58FA3}}
+</style>
+<rect class="bg" width="400" height="140" rx="8"/>
+<text class="t" x="20" y="36">Webstore</text>
+<text class="d" x="20" y="64">Server-rendered online shop with accounts,</text>
+<text class="d" x="20" y="83">a cart and Stripe checkout.</text>
+<text class="k" x="20" y="118">Express  ·  EJS  ·  PostgreSQL</text>
+</svg>
