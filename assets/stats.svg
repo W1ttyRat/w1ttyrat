@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150" role="img" aria-label="GitHub stats">
+<style>.bg{fill:#E6EDEE}.n{fill:#1F3A4D;font:700 30px sans-serif}.l{fill:#1F3A4D;font:13px sans-serif;opacity:.75}.h{fill:#1F3A4D;font:600 13px sans-serif}@media (prefers-color-scheme: dark){.bg{fill:#1F3A4D}.n{fill:#F2B84B}.l,.h{fill:#E6EDEE}}</style>
+<rect class="bg" width="800" height="150" rx="8"/>
+<text class="n" x="30" y="62">32</text><text class="l" x="30" y="86">Public repos</text>
+<text class="n" x="160" y="62">2</text><text class="l" x="160" y="86">Stars</text>
+<text class="n" x="290" y="62">1</text><text class="l" x="290" y="86">Followers</text>
+<text class="h" x="440" y="36">Top languages (by repo)</text>
+<rect x="440.0" y="48" width="134.4" height="10" fill="#2F7FA8"/>
+<rect x="574.4" y="48" width="73.3" height="10" fill="#F2B84B"/>
+<rect x="647.8" y="48" width="48.9" height="10" fill="#E58FA3"/>
+<rect x="696.7" y="48" width="36.7" height="10" fill="#6CC0E8"/>
+<rect x="733.3" y="48" width="36.7" height="10" fill="#8FB996"/>
+<circle cx="445" cy="86" r="5" fill="#2F7FA8"/><text class="l" x="456" y="90">JavaScript 11</text>
+<circle cx="565" cy="86" r="5" fill="#F2B84B"/><text class="l" x="576" y="90">Python 6</text>
+<circle cx="685" cy="86" r="5" fill="#E58FA3"/><text class="l" x="696" y="90">TypeScript 4</text>
+<circle cx="445" cy="112" r="5" fill="#6CC0E8"/><text class="l" x="456" y="116">Java 3</text>
+<circle cx="565" cy="112" r="5" fill="#8FB996"/><text class="l" x="576" y="116">GDScript 3</text>
+</svg>
